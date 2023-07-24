@@ -1,1 +1,1 @@
-Welcome to the azurelearning wiki!
+edit azurelearning wiki!
